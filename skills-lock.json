@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "skills": {
+    "Export Mind Map as Image": {
+      "source": "ssshooter/mind-elixir-core",
+      "sourceType": "github",
+      "computedHash": "509fbf40128dcb8c2e918e65470b35c6ba29e50de9cd0ae2fdafeae888644954"
+    },
+    "Integrate Mind Elixir": {
+      "source": "ssshooter/mind-elixir-core",
+      "sourceType": "github",
+      "computedHash": "724f24c079e47e1a84780795aafb3e5da9c73486248ed6b7c34d9b7951193546"
+    },
+    "Mind Elixir Plaintext Format": {
+      "source": "ssshooter/mind-elixir-core",
+      "sourceType": "github",
+      "computedHash": "54a0e1730fae4c638abbeebc6760f98d1a665f6fab4fb7ccd678d9aeaef76309"
+    },
+    "Streaming Mindmap Rendering": {
+      "source": "ssshooter/mind-elixir-core",
+      "sourceType": "github",
+      "computedHash": "f473ca204ca4ff549bb006be8f1101c933eba92115d74219eba2604fc204efc2"
+    },
+    "shadcn": {
+      "source": "shadcn/ui",
+      "sourceType": "github",
+      "computedHash": "873c67922d80775a9fdf596db7964b579f0408c30ec6e3d11989f6055bbec89f"
+    }
+  }
+}
